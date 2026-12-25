@@ -73,3 +73,11 @@ The application evaluates mission performance using:
 ## 🎯 Project Objective
 
 The main objective of this project is to develop an efficient and reliable drone fleet management system that improves mission planning, reduces unnecessary travel distance, prioritizes critical inspection tasks, and maintains safe flight operations through intelligent route planning and dynamic replanning.
+
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+🔗 **[Multi-Objective Autonomous Drone Fleet Mission Planning Simulator](https://multipurposedronesystem-8x6xcqytbgmcftmvtfig2o.streamlit.app/)**
+
+Explore autonomous drone fleet management, intelligent task allocation, A* pathfinding, CP-SAT optimization, and dynamic mission replanning.
